@@ -1,8 +1,8 @@
 export default function Home() {
   return (
-    <main style={{ padding: "40px", fontFamily: "Arial" }}>
+    <main style={{ padding: 40 }}>
       <h1>Dynasty Football Trade Calculator</h1>
-      <p>The website is live 🎉</p>
+      <p>The site is working ✅</p>
     </main>
   );
 }
